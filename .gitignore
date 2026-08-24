@@ -1,0 +1,2 @@
+# Keep API keys secure - never commit these
+# API keys should be entered through the UI, not hardcoded
